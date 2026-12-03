@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build output (server)
+[Bb]in/
+[Oo]bj/
+*.log
+TestResults/
+
+# Secrets / local config
+appsettings.*.local.json
+.env
+.env.*
+!.env.example
+
+# Node (client)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
